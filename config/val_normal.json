@@ -1,0 +1,1402 @@
+[
+  {
+    "category": "3_adapter",
+    "sample_id": "S0013",
+    "group_folder": "3_adapter/S0013",
+    "views": [
+      "data/train_raw/Train/3_adapter/S0013/0.png",
+      "data/train_raw/Train/3_adapter/S0013/1.png",
+      "data/train_raw/Train/3_adapter/S0013/2.png",
+      "data/train_raw/Train/3_adapter/S0013/3.png",
+      "data/train_raw/Train/3_adapter/S0013/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "3_adapter",
+    "sample_id": "S0009",
+    "group_folder": "3_adapter/S0009",
+    "views": [
+      "data/train_raw/Train/3_adapter/S0009/0.png",
+      "data/train_raw/Train/3_adapter/S0009/1.png",
+      "data/train_raw/Train/3_adapter/S0009/2.png",
+      "data/train_raw/Train/3_adapter/S0009/3.png",
+      "data/train_raw/Train/3_adapter/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "DVD_switch",
+    "sample_id": "S0020",
+    "group_folder": "DVD_switch/S0020",
+    "views": [
+      "data/train_raw/Train/DVD_switch/S0020/0.png",
+      "data/train_raw/Train/DVD_switch/S0020/1.png",
+      "data/train_raw/Train/DVD_switch/S0020/2.png",
+      "data/train_raw/Train/DVD_switch/S0020/3.png",
+      "data/train_raw/Train/DVD_switch/S0020/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "DVD_switch",
+    "sample_id": "S0009",
+    "group_folder": "DVD_switch/S0009",
+    "views": [
+      "data/train_raw/Train/DVD_switch/S0009/0.png",
+      "data/train_raw/Train/DVD_switch/S0009/1.png",
+      "data/train_raw/Train/DVD_switch/S0009/2.png",
+      "data/train_raw/Train/DVD_switch/S0009/3.png",
+      "data/train_raw/Train/DVD_switch/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "D_sub_connector",
+    "sample_id": "S0017",
+    "group_folder": "D_sub_connector/S0017",
+    "views": [
+      "data/train_raw/Train/D_sub_connector/S0017/0.png",
+      "data/train_raw/Train/D_sub_connector/S0017/1.png",
+      "data/train_raw/Train/D_sub_connector/S0017/2.png",
+      "data/train_raw/Train/D_sub_connector/S0017/3.png",
+      "data/train_raw/Train/D_sub_connector/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "D_sub_connector",
+    "sample_id": "S0001",
+    "group_folder": "D_sub_connector/S0001",
+    "views": [
+      "data/train_raw/Train/D_sub_connector/S0001/0.png",
+      "data/train_raw/Train/D_sub_connector/S0001/1.png",
+      "data/train_raw/Train/D_sub_connector/S0001/2.png",
+      "data/train_raw/Train/D_sub_connector/S0001/3.png",
+      "data/train_raw/Train/D_sub_connector/S0001/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "PLCC_socket",
+    "sample_id": "S0009",
+    "group_folder": "PLCC_socket/S0009",
+    "views": [
+      "data/train_raw/Train/PLCC_socket/S0009/0.png",
+      "data/train_raw/Train/PLCC_socket/S0009/1.png",
+      "data/train_raw/Train/PLCC_socket/S0009/2.png",
+      "data/train_raw/Train/PLCC_socket/S0009/3.png",
+      "data/train_raw/Train/PLCC_socket/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "PLCC_socket",
+    "sample_id": "S0011",
+    "group_folder": "PLCC_socket/S0011",
+    "views": [
+      "data/train_raw/Train/PLCC_socket/S0011/0.png",
+      "data/train_raw/Train/PLCC_socket/S0011/1.png",
+      "data/train_raw/Train/PLCC_socket/S0011/2.png",
+      "data/train_raw/Train/PLCC_socket/S0011/3.png",
+      "data/train_raw/Train/PLCC_socket/S0011/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "VR_joystick",
+    "sample_id": "S0018",
+    "group_folder": "VR_joystick/S0018",
+    "views": [
+      "data/train_raw/Train/VR_joystick/S0018/0.png",
+      "data/train_raw/Train/VR_joystick/S0018/1.png",
+      "data/train_raw/Train/VR_joystick/S0018/2.png",
+      "data/train_raw/Train/VR_joystick/S0018/3.png",
+      "data/train_raw/Train/VR_joystick/S0018/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "VR_joystick",
+    "sample_id": "S0012",
+    "group_folder": "VR_joystick/S0012",
+    "views": [
+      "data/train_raw/Train/VR_joystick/S0012/0.png",
+      "data/train_raw/Train/VR_joystick/S0012/1.png",
+      "data/train_raw/Train/VR_joystick/S0012/2.png",
+      "data/train_raw/Train/VR_joystick/S0012/3.png",
+      "data/train_raw/Train/VR_joystick/S0012/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "accurate_detection_switch",
+    "sample_id": "S0006",
+    "group_folder": "accurate_detection_switch/S0006",
+    "views": [
+      "data/train_raw/Train/accurate_detection_switch/S0006/0.png",
+      "data/train_raw/Train/accurate_detection_switch/S0006/1.png",
+      "data/train_raw/Train/accurate_detection_switch/S0006/2.png",
+      "data/train_raw/Train/accurate_detection_switch/S0006/3.png",
+      "data/train_raw/Train/accurate_detection_switch/S0006/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "accurate_detection_switch",
+    "sample_id": "S0011",
+    "group_folder": "accurate_detection_switch/S0011",
+    "views": [
+      "data/train_raw/Train/accurate_detection_switch/S0011/0.png",
+      "data/train_raw/Train/accurate_detection_switch/S0011/1.png",
+      "data/train_raw/Train/accurate_detection_switch/S0011/2.png",
+      "data/train_raw/Train/accurate_detection_switch/S0011/3.png",
+      "data/train_raw/Train/accurate_detection_switch/S0011/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "battery",
+    "sample_id": "S0010",
+    "group_folder": "battery/S0010",
+    "views": [
+      "data/train_raw/Train/battery/S0010/0.png",
+      "data/train_raw/Train/battery/S0010/1.png",
+      "data/train_raw/Train/battery/S0010/2.png",
+      "data/train_raw/Train/battery/S0010/3.png",
+      "data/train_raw/Train/battery/S0010/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "battery",
+    "sample_id": "S0008",
+    "group_folder": "battery/S0008",
+    "views": [
+      "data/train_raw/Train/battery/S0008/0.png",
+      "data/train_raw/Train/battery/S0008/1.png",
+      "data/train_raw/Train/battery/S0008/2.png",
+      "data/train_raw/Train/battery/S0008/3.png",
+      "data/train_raw/Train/battery/S0008/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "blade_switch",
+    "sample_id": "S0003",
+    "group_folder": "blade_switch/S0003",
+    "views": [
+      "data/train_raw/Train/blade_switch/S0003/0.png",
+      "data/train_raw/Train/blade_switch/S0003/1.png",
+      "data/train_raw/Train/blade_switch/S0003/2.png",
+      "data/train_raw/Train/blade_switch/S0003/3.png",
+      "data/train_raw/Train/blade_switch/S0003/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "blade_switch",
+    "sample_id": "S0016",
+    "group_folder": "blade_switch/S0016",
+    "views": [
+      "data/train_raw/Train/blade_switch/S0016/0.png",
+      "data/train_raw/Train/blade_switch/S0016/1.png",
+      "data/train_raw/Train/blade_switch/S0016/2.png",
+      "data/train_raw/Train/blade_switch/S0016/3.png",
+      "data/train_raw/Train/blade_switch/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "boost_converter_module",
+    "sample_id": "S0003",
+    "group_folder": "boost_converter_module/S0003",
+    "views": [
+      "data/train_raw/Train/boost_converter_module/S0003/0.png",
+      "data/train_raw/Train/boost_converter_module/S0003/1.png",
+      "data/train_raw/Train/boost_converter_module/S0003/2.png",
+      "data/train_raw/Train/boost_converter_module/S0003/3.png",
+      "data/train_raw/Train/boost_converter_module/S0003/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "boost_converter_module",
+    "sample_id": "S0015",
+    "group_folder": "boost_converter_module/S0015",
+    "views": [
+      "data/train_raw/Train/boost_converter_module/S0015/0.png",
+      "data/train_raw/Train/boost_converter_module/S0015/1.png",
+      "data/train_raw/Train/boost_converter_module/S0015/2.png",
+      "data/train_raw/Train/boost_converter_module/S0015/3.png",
+      "data/train_raw/Train/boost_converter_module/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "button_battery_holder",
+    "sample_id": "S0009",
+    "group_folder": "button_battery_holder/S0009",
+    "views": [
+      "data/train_raw/Train/button_battery_holder/S0009/0.png",
+      "data/train_raw/Train/button_battery_holder/S0009/1.png",
+      "data/train_raw/Train/button_battery_holder/S0009/2.png",
+      "data/train_raw/Train/button_battery_holder/S0009/3.png",
+      "data/train_raw/Train/button_battery_holder/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "button_battery_holder",
+    "sample_id": "S0013",
+    "group_folder": "button_battery_holder/S0013",
+    "views": [
+      "data/train_raw/Train/button_battery_holder/S0013/0.png",
+      "data/train_raw/Train/button_battery_holder/S0013/1.png",
+      "data/train_raw/Train/button_battery_holder/S0013/2.png",
+      "data/train_raw/Train/button_battery_holder/S0013/3.png",
+      "data/train_raw/Train/button_battery_holder/S0013/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "circuit_breaker",
+    "sample_id": "S0020",
+    "group_folder": "circuit_breaker/S0020",
+    "views": [
+      "data/train_raw/Train/circuit_breaker/S0020/0.png",
+      "data/train_raw/Train/circuit_breaker/S0020/1.png",
+      "data/train_raw/Train/circuit_breaker/S0020/2.png",
+      "data/train_raw/Train/circuit_breaker/S0020/3.png",
+      "data/train_raw/Train/circuit_breaker/S0020/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "circuit_breaker",
+    "sample_id": "S0004",
+    "group_folder": "circuit_breaker/S0004",
+    "views": [
+      "data/train_raw/Train/circuit_breaker/S0004/0.png",
+      "data/train_raw/Train/circuit_breaker/S0004/1.png",
+      "data/train_raw/Train/circuit_breaker/S0004/2.png",
+      "data/train_raw/Train/circuit_breaker/S0004/3.png",
+      "data/train_raw/Train/circuit_breaker/S0004/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "connector_housing_female",
+    "sample_id": "S0006",
+    "group_folder": "connector_housing_female/S0006",
+    "views": [
+      "data/train_raw/Train/connector_housing_female/S0006/0.png",
+      "data/train_raw/Train/connector_housing_female/S0006/1.png",
+      "data/train_raw/Train/connector_housing_female/S0006/2.png",
+      "data/train_raw/Train/connector_housing_female/S0006/3.png",
+      "data/train_raw/Train/connector_housing_female/S0006/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "connector_housing_female",
+    "sample_id": "S0014",
+    "group_folder": "connector_housing_female/S0014",
+    "views": [
+      "data/train_raw/Train/connector_housing_female/S0014/0.png",
+      "data/train_raw/Train/connector_housing_female/S0014/1.png",
+      "data/train_raw/Train/connector_housing_female/S0014/2.png",
+      "data/train_raw/Train/connector_housing_female/S0014/3.png",
+      "data/train_raw/Train/connector_housing_female/S0014/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "crimp_st_cable_mount_box",
+    "sample_id": "S0019",
+    "group_folder": "crimp_st_cable_mount_box/S0019",
+    "views": [
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0019/0.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0019/1.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0019/2.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0019/3.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0019/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "crimp_st_cable_mount_box",
+    "sample_id": "S0017",
+    "group_folder": "crimp_st_cable_mount_box/S0017",
+    "views": [
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0017/0.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0017/1.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0017/2.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0017/3.png",
+      "data/train_raw/Train/crimp_st_cable_mount_box/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "dc_jack",
+    "sample_id": "S0007",
+    "group_folder": "dc_jack/S0007",
+    "views": [
+      "data/train_raw/Train/dc_jack/S0007/0.png",
+      "data/train_raw/Train/dc_jack/S0007/1.png",
+      "data/train_raw/Train/dc_jack/S0007/2.png",
+      "data/train_raw/Train/dc_jack/S0007/3.png",
+      "data/train_raw/Train/dc_jack/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "dc_jack",
+    "sample_id": "S0012",
+    "group_folder": "dc_jack/S0012",
+    "views": [
+      "data/train_raw/Train/dc_jack/S0012/0.png",
+      "data/train_raw/Train/dc_jack/S0012/1.png",
+      "data/train_raw/Train/dc_jack/S0012/2.png",
+      "data/train_raw/Train/dc_jack/S0012/3.png",
+      "data/train_raw/Train/dc_jack/S0012/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "dc_power_connector",
+    "sample_id": "S0016",
+    "group_folder": "dc_power_connector/S0016",
+    "views": [
+      "data/train_raw/Train/dc_power_connector/S0016/0.png",
+      "data/train_raw/Train/dc_power_connector/S0016/1.png",
+      "data/train_raw/Train/dc_power_connector/S0016/2.png",
+      "data/train_raw/Train/dc_power_connector/S0016/3.png",
+      "data/train_raw/Train/dc_power_connector/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "dc_power_connector",
+    "sample_id": "S0005",
+    "group_folder": "dc_power_connector/S0005",
+    "views": [
+      "data/train_raw/Train/dc_power_connector/S0005/0.png",
+      "data/train_raw/Train/dc_power_connector/S0005/1.png",
+      "data/train_raw/Train/dc_power_connector/S0005/2.png",
+      "data/train_raw/Train/dc_power_connector/S0005/3.png",
+      "data/train_raw/Train/dc_power_connector/S0005/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "detection_switch",
+    "sample_id": "S0007",
+    "group_folder": "detection_switch/S0007",
+    "views": [
+      "data/train_raw/Train/detection_switch/S0007/0.png",
+      "data/train_raw/Train/detection_switch/S0007/1.png",
+      "data/train_raw/Train/detection_switch/S0007/2.png",
+      "data/train_raw/Train/detection_switch/S0007/3.png",
+      "data/train_raw/Train/detection_switch/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "detection_switch",
+    "sample_id": "S0019",
+    "group_folder": "detection_switch/S0019",
+    "views": [
+      "data/train_raw/Train/detection_switch/S0019/0.png",
+      "data/train_raw/Train/detection_switch/S0019/1.png",
+      "data/train_raw/Train/detection_switch/S0019/2.png",
+      "data/train_raw/Train/detection_switch/S0019/3.png",
+      "data/train_raw/Train/detection_switch/S0019/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "effect_transistor",
+    "sample_id": "S0001",
+    "group_folder": "effect_transistor/S0001",
+    "views": [
+      "data/train_raw/Train/effect_transistor/S0001/0.png",
+      "data/train_raw/Train/effect_transistor/S0001/1.png",
+      "data/train_raw/Train/effect_transistor/S0001/2.png",
+      "data/train_raw/Train/effect_transistor/S0001/3.png",
+      "data/train_raw/Train/effect_transistor/S0001/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "effect_transistor",
+    "sample_id": "S0009",
+    "group_folder": "effect_transistor/S0009",
+    "views": [
+      "data/train_raw/Train/effect_transistor/S0009/0.png",
+      "data/train_raw/Train/effect_transistor/S0009/1.png",
+      "data/train_raw/Train/effect_transistor/S0009/2.png",
+      "data/train_raw/Train/effect_transistor/S0009/3.png",
+      "data/train_raw/Train/effect_transistor/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "electronic_watch_movement",
+    "sample_id": "S0017",
+    "group_folder": "electronic_watch_movement/S0017",
+    "views": [
+      "data/train_raw/Train/electronic_watch_movement/S0017/0.png",
+      "data/train_raw/Train/electronic_watch_movement/S0017/1.png",
+      "data/train_raw/Train/electronic_watch_movement/S0017/2.png",
+      "data/train_raw/Train/electronic_watch_movement/S0017/3.png",
+      "data/train_raw/Train/electronic_watch_movement/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "electronic_watch_movement",
+    "sample_id": "S0008",
+    "group_folder": "electronic_watch_movement/S0008",
+    "views": [
+      "data/train_raw/Train/electronic_watch_movement/S0008/0.png",
+      "data/train_raw/Train/electronic_watch_movement/S0008/1.png",
+      "data/train_raw/Train/electronic_watch_movement/S0008/2.png",
+      "data/train_raw/Train/electronic_watch_movement/S0008/3.png",
+      "data/train_raw/Train/electronic_watch_movement/S0008/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "ffc_connector_plug",
+    "sample_id": "S0009",
+    "group_folder": "ffc_connector_plug/S0009",
+    "views": [
+      "data/train_raw/Train/ffc_connector_plug/S0009/0.png",
+      "data/train_raw/Train/ffc_connector_plug/S0009/1.png",
+      "data/train_raw/Train/ffc_connector_plug/S0009/2.png",
+      "data/train_raw/Train/ffc_connector_plug/S0009/3.png",
+      "data/train_raw/Train/ffc_connector_plug/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "ffc_connector_plug",
+    "sample_id": "S0011",
+    "group_folder": "ffc_connector_plug/S0011",
+    "views": [
+      "data/train_raw/Train/ffc_connector_plug/S0011/0.png",
+      "data/train_raw/Train/ffc_connector_plug/S0011/1.png",
+      "data/train_raw/Train/ffc_connector_plug/S0011/2.png",
+      "data/train_raw/Train/ffc_connector_plug/S0011/3.png",
+      "data/train_raw/Train/ffc_connector_plug/S0011/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "ingot_buckle",
+    "sample_id": "S0009",
+    "group_folder": "ingot_buckle/S0009",
+    "views": [
+      "data/train_raw/Train/ingot_buckle/S0009/0.png",
+      "data/train_raw/Train/ingot_buckle/S0009/1.png",
+      "data/train_raw/Train/ingot_buckle/S0009/2.png",
+      "data/train_raw/Train/ingot_buckle/S0009/3.png",
+      "data/train_raw/Train/ingot_buckle/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "ingot_buckle",
+    "sample_id": "S0020",
+    "group_folder": "ingot_buckle/S0020",
+    "views": [
+      "data/train_raw/Train/ingot_buckle/S0020/0.png",
+      "data/train_raw/Train/ingot_buckle/S0020/1.png",
+      "data/train_raw/Train/ingot_buckle/S0020/2.png",
+      "data/train_raw/Train/ingot_buckle/S0020/3.png",
+      "data/train_raw/Train/ingot_buckle/S0020/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "laser_diode",
+    "sample_id": "S0015",
+    "group_folder": "laser_diode/S0015",
+    "views": [
+      "data/train_raw/Train/laser_diode/S0015/0.png",
+      "data/train_raw/Train/laser_diode/S0015/1.png",
+      "data/train_raw/Train/laser_diode/S0015/2.png",
+      "data/train_raw/Train/laser_diode/S0015/3.png",
+      "data/train_raw/Train/laser_diode/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "laser_diode",
+    "sample_id": "S0003",
+    "group_folder": "laser_diode/S0003",
+    "views": [
+      "data/train_raw/Train/laser_diode/S0003/0.png",
+      "data/train_raw/Train/laser_diode/S0003/1.png",
+      "data/train_raw/Train/laser_diode/S0003/2.png",
+      "data/train_raw/Train/laser_diode/S0003/3.png",
+      "data/train_raw/Train/laser_diode/S0003/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lego_pin_connector_plate",
+    "sample_id": "S0005",
+    "group_folder": "lego_pin_connector_plate/S0005",
+    "views": [
+      "data/train_raw/Train/lego_pin_connector_plate/S0005/0.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0005/1.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0005/2.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0005/3.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0005/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lego_pin_connector_plate",
+    "sample_id": "S0007",
+    "group_folder": "lego_pin_connector_plate/S0007",
+    "views": [
+      "data/train_raw/Train/lego_pin_connector_plate/S0007/0.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0007/1.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0007/2.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0007/3.png",
+      "data/train_raw/Train/lego_pin_connector_plate/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "limit_switch",
+    "sample_id": "S0009",
+    "group_folder": "limit_switch/S0009",
+    "views": [
+      "data/train_raw/Train/limit_switch/S0009/0.png",
+      "data/train_raw/Train/limit_switch/S0009/1.png",
+      "data/train_raw/Train/limit_switch/S0009/2.png",
+      "data/train_raw/Train/limit_switch/S0009/3.png",
+      "data/train_raw/Train/limit_switch/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "limit_switch",
+    "sample_id": "S0002",
+    "group_folder": "limit_switch/S0002",
+    "views": [
+      "data/train_raw/Train/limit_switch/S0002/0.png",
+      "data/train_raw/Train/limit_switch/S0002/1.png",
+      "data/train_raw/Train/limit_switch/S0002/2.png",
+      "data/train_raw/Train/limit_switch/S0002/3.png",
+      "data/train_raw/Train/limit_switch/S0002/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lithium_battery_plug",
+    "sample_id": "S0014",
+    "group_folder": "lithium_battery_plug/S0014",
+    "views": [
+      "data/train_raw/Train/lithium_battery_plug/S0014/0.png",
+      "data/train_raw/Train/lithium_battery_plug/S0014/1.png",
+      "data/train_raw/Train/lithium_battery_plug/S0014/2.png",
+      "data/train_raw/Train/lithium_battery_plug/S0014/3.png",
+      "data/train_raw/Train/lithium_battery_plug/S0014/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lithium_battery_plug",
+    "sample_id": "S0004",
+    "group_folder": "lithium_battery_plug/S0004",
+    "views": [
+      "data/train_raw/Train/lithium_battery_plug/S0004/0.png",
+      "data/train_raw/Train/lithium_battery_plug/S0004/1.png",
+      "data/train_raw/Train/lithium_battery_plug/S0004/2.png",
+      "data/train_raw/Train/lithium_battery_plug/S0004/3.png",
+      "data/train_raw/Train/lithium_battery_plug/S0004/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "littel_fuse",
+    "sample_id": "S0017",
+    "group_folder": "littel_fuse/S0017",
+    "views": [
+      "data/train_raw/Train/littel_fuse/S0017/0.png",
+      "data/train_raw/Train/littel_fuse/S0017/1.png",
+      "data/train_raw/Train/littel_fuse/S0017/2.png",
+      "data/train_raw/Train/littel_fuse/S0017/3.png",
+      "data/train_raw/Train/littel_fuse/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "littel_fuse",
+    "sample_id": "S0013",
+    "group_folder": "littel_fuse/S0013",
+    "views": [
+      "data/train_raw/Train/littel_fuse/S0013/0.png",
+      "data/train_raw/Train/littel_fuse/S0013/1.png",
+      "data/train_raw/Train/littel_fuse/S0013/2.png",
+      "data/train_raw/Train/littel_fuse/S0013/3.png",
+      "data/train_raw/Train/littel_fuse/S0013/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lock",
+    "sample_id": "S0013",
+    "group_folder": "lock/S0013",
+    "views": [
+      "data/train_raw/Train/lock/S0013/0.png",
+      "data/train_raw/Train/lock/S0013/1.png",
+      "data/train_raw/Train/lock/S0013/2.png",
+      "data/train_raw/Train/lock/S0013/3.png",
+      "data/train_raw/Train/lock/S0013/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "lock",
+    "sample_id": "S0010",
+    "group_folder": "lock/S0010",
+    "views": [
+      "data/train_raw/Train/lock/S0010/0.png",
+      "data/train_raw/Train/lock/S0010/1.png",
+      "data/train_raw/Train/lock/S0010/2.png",
+      "data/train_raw/Train/lock/S0010/3.png",
+      "data/train_raw/Train/lock/S0010/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "miniature_lifting_motor",
+    "sample_id": "S0010",
+    "group_folder": "miniature_lifting_motor/S0010",
+    "views": [
+      "data/train_raw/Train/miniature_lifting_motor/S0010/0.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0010/1.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0010/2.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0010/3.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0010/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "miniature_lifting_motor",
+    "sample_id": "S0015",
+    "group_folder": "miniature_lifting_motor/S0015",
+    "views": [
+      "data/train_raw/Train/miniature_lifting_motor/S0015/0.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0015/1.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0015/2.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0015/3.png",
+      "data/train_raw/Train/miniature_lifting_motor/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "mobile_charging_connector",
+    "sample_id": "S0008",
+    "group_folder": "mobile_charging_connector/S0008",
+    "views": [
+      "data/train_raw/Train/mobile_charging_connector/S0008/0.png",
+      "data/train_raw/Train/mobile_charging_connector/S0008/1.png",
+      "data/train_raw/Train/mobile_charging_connector/S0008/2.png",
+      "data/train_raw/Train/mobile_charging_connector/S0008/3.png",
+      "data/train_raw/Train/mobile_charging_connector/S0008/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "mobile_charging_connector",
+    "sample_id": "S0015",
+    "group_folder": "mobile_charging_connector/S0015",
+    "views": [
+      "data/train_raw/Train/mobile_charging_connector/S0015/0.png",
+      "data/train_raw/Train/mobile_charging_connector/S0015/1.png",
+      "data/train_raw/Train/mobile_charging_connector/S0015/2.png",
+      "data/train_raw/Train/mobile_charging_connector/S0015/3.png",
+      "data/train_raw/Train/mobile_charging_connector/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_bracket",
+    "sample_id": "S0016",
+    "group_folder": "motor_bracket/S0016",
+    "views": [
+      "data/train_raw/Train/motor_bracket/S0016/0.png",
+      "data/train_raw/Train/motor_bracket/S0016/1.png",
+      "data/train_raw/Train/motor_bracket/S0016/2.png",
+      "data/train_raw/Train/motor_bracket/S0016/3.png",
+      "data/train_raw/Train/motor_bracket/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_bracket",
+    "sample_id": "S0011",
+    "group_folder": "motor_bracket/S0011",
+    "views": [
+      "data/train_raw/Train/motor_bracket/S0011/0.png",
+      "data/train_raw/Train/motor_bracket/S0011/1.png",
+      "data/train_raw/Train/motor_bracket/S0011/2.png",
+      "data/train_raw/Train/motor_bracket/S0011/3.png",
+      "data/train_raw/Train/motor_bracket/S0011/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_gear_reducer",
+    "sample_id": "S0007",
+    "group_folder": "motor_gear_reducer/S0007",
+    "views": [
+      "data/train_raw/Train/motor_gear_reducer/S0007/0.png",
+      "data/train_raw/Train/motor_gear_reducer/S0007/1.png",
+      "data/train_raw/Train/motor_gear_reducer/S0007/2.png",
+      "data/train_raw/Train/motor_gear_reducer/S0007/3.png",
+      "data/train_raw/Train/motor_gear_reducer/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_gear_reducer",
+    "sample_id": "S0017",
+    "group_folder": "motor_gear_reducer/S0017",
+    "views": [
+      "data/train_raw/Train/motor_gear_reducer/S0017/0.png",
+      "data/train_raw/Train/motor_gear_reducer/S0017/1.png",
+      "data/train_raw/Train/motor_gear_reducer/S0017/2.png",
+      "data/train_raw/Train/motor_gear_reducer/S0017/3.png",
+      "data/train_raw/Train/motor_gear_reducer/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_plug",
+    "sample_id": "S0008",
+    "group_folder": "motor_plug/S0008",
+    "views": [
+      "data/train_raw/Train/motor_plug/S0008/0.png",
+      "data/train_raw/Train/motor_plug/S0008/1.png",
+      "data/train_raw/Train/motor_plug/S0008/2.png",
+      "data/train_raw/Train/motor_plug/S0008/3.png",
+      "data/train_raw/Train/motor_plug/S0008/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "motor_plug",
+    "sample_id": "S0016",
+    "group_folder": "motor_plug/S0016",
+    "views": [
+      "data/train_raw/Train/motor_plug/S0016/0.png",
+      "data/train_raw/Train/motor_plug/S0016/1.png",
+      "data/train_raw/Train/motor_plug/S0016/2.png",
+      "data/train_raw/Train/motor_plug/S0016/3.png",
+      "data/train_raw/Train/motor_plug/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "pencil_sharpener",
+    "sample_id": "S0004",
+    "group_folder": "pencil_sharpener/S0004",
+    "views": [
+      "data/train_raw/Train/pencil_sharpener/S0004/0.png",
+      "data/train_raw/Train/pencil_sharpener/S0004/1.png",
+      "data/train_raw/Train/pencil_sharpener/S0004/2.png",
+      "data/train_raw/Train/pencil_sharpener/S0004/3.png",
+      "data/train_raw/Train/pencil_sharpener/S0004/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "pencil_sharpener",
+    "sample_id": "S0001",
+    "group_folder": "pencil_sharpener/S0001",
+    "views": [
+      "data/train_raw/Train/pencil_sharpener/S0001/0.png",
+      "data/train_raw/Train/pencil_sharpener/S0001/1.png",
+      "data/train_raw/Train/pencil_sharpener/S0001/2.png",
+      "data/train_raw/Train/pencil_sharpener/S0001/3.png",
+      "data/train_raw/Train/pencil_sharpener/S0001/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "pinboard_connector",
+    "sample_id": "S0013",
+    "group_folder": "pinboard_connector/S0013",
+    "views": [
+      "data/train_raw/Train/pinboard_connector/S0013/0.png",
+      "data/train_raw/Train/pinboard_connector/S0013/1.png",
+      "data/train_raw/Train/pinboard_connector/S0013/2.png",
+      "data/train_raw/Train/pinboard_connector/S0013/3.png",
+      "data/train_raw/Train/pinboard_connector/S0013/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "pinboard_connector",
+    "sample_id": "S0007",
+    "group_folder": "pinboard_connector/S0007",
+    "views": [
+      "data/train_raw/Train/pinboard_connector/S0007/0.png",
+      "data/train_raw/Train/pinboard_connector/S0007/1.png",
+      "data/train_raw/Train/pinboard_connector/S0007/2.png",
+      "data/train_raw/Train/pinboard_connector/S0007/3.png",
+      "data/train_raw/Train/pinboard_connector/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "potentiometer",
+    "sample_id": "S0008",
+    "group_folder": "potentiometer/S0008",
+    "views": [
+      "data/train_raw/Train/potentiometer/S0008/0.png",
+      "data/train_raw/Train/potentiometer/S0008/1.png",
+      "data/train_raw/Train/potentiometer/S0008/2.png",
+      "data/train_raw/Train/potentiometer/S0008/3.png",
+      "data/train_raw/Train/potentiometer/S0008/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "potentiometer",
+    "sample_id": "S0006",
+    "group_folder": "potentiometer/S0006",
+    "views": [
+      "data/train_raw/Train/potentiometer/S0006/0.png",
+      "data/train_raw/Train/potentiometer/S0006/1.png",
+      "data/train_raw/Train/potentiometer/S0006/2.png",
+      "data/train_raw/Train/potentiometer/S0006/3.png",
+      "data/train_raw/Train/potentiometer/S0006/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "power_jack",
+    "sample_id": "S0002",
+    "group_folder": "power_jack/S0002",
+    "views": [
+      "data/train_raw/Train/power_jack/S0002/0.png",
+      "data/train_raw/Train/power_jack/S0002/1.png",
+      "data/train_raw/Train/power_jack/S0002/2.png",
+      "data/train_raw/Train/power_jack/S0002/3.png",
+      "data/train_raw/Train/power_jack/S0002/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "power_jack",
+    "sample_id": "S0020",
+    "group_folder": "power_jack/S0020",
+    "views": [
+      "data/train_raw/Train/power_jack/S0020/0.png",
+      "data/train_raw/Train/power_jack/S0020/1.png",
+      "data/train_raw/Train/power_jack/S0020/2.png",
+      "data/train_raw/Train/power_jack/S0020/3.png",
+      "data/train_raw/Train/power_jack/S0020/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "power_strip_socket",
+    "sample_id": "S0016",
+    "group_folder": "power_strip_socket/S0016",
+    "views": [
+      "data/train_raw/Train/power_strip_socket/S0016/0.png",
+      "data/train_raw/Train/power_strip_socket/S0016/1.png",
+      "data/train_raw/Train/power_strip_socket/S0016/2.png",
+      "data/train_raw/Train/power_strip_socket/S0016/3.png",
+      "data/train_raw/Train/power_strip_socket/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "power_strip_socket",
+    "sample_id": "S0005",
+    "group_folder": "power_strip_socket/S0005",
+    "views": [
+      "data/train_raw/Train/power_strip_socket/S0005/0.png",
+      "data/train_raw/Train/power_strip_socket/S0005/1.png",
+      "data/train_raw/Train/power_strip_socket/S0005/2.png",
+      "data/train_raw/Train/power_strip_socket/S0005/3.png",
+      "data/train_raw/Train/power_strip_socket/S0005/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "purple_clay_pot",
+    "sample_id": "S0010",
+    "group_folder": "purple_clay_pot/S0010",
+    "views": [
+      "data/train_raw/Train/purple_clay_pot/S0010/0.png",
+      "data/train_raw/Train/purple_clay_pot/S0010/1.png",
+      "data/train_raw/Train/purple_clay_pot/S0010/2.png",
+      "data/train_raw/Train/purple_clay_pot/S0010/3.png",
+      "data/train_raw/Train/purple_clay_pot/S0010/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "purple_clay_pot",
+    "sample_id": "S0004",
+    "group_folder": "purple_clay_pot/S0004",
+    "views": [
+      "data/train_raw/Train/purple_clay_pot/S0004/0.png",
+      "data/train_raw/Train/purple_clay_pot/S0004/1.png",
+      "data/train_raw/Train/purple_clay_pot/S0004/2.png",
+      "data/train_raw/Train/purple_clay_pot/S0004/3.png",
+      "data/train_raw/Train/purple_clay_pot/S0004/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "retaining_ring",
+    "sample_id": "S0017",
+    "group_folder": "retaining_ring/S0017",
+    "views": [
+      "data/train_raw/Train/retaining_ring/S0017/0.png",
+      "data/train_raw/Train/retaining_ring/S0017/1.png",
+      "data/train_raw/Train/retaining_ring/S0017/2.png",
+      "data/train_raw/Train/retaining_ring/S0017/3.png",
+      "data/train_raw/Train/retaining_ring/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "retaining_ring",
+    "sample_id": "S0016",
+    "group_folder": "retaining_ring/S0016",
+    "views": [
+      "data/train_raw/Train/retaining_ring/S0016/0.png",
+      "data/train_raw/Train/retaining_ring/S0016/1.png",
+      "data/train_raw/Train/retaining_ring/S0016/2.png",
+      "data/train_raw/Train/retaining_ring/S0016/3.png",
+      "data/train_raw/Train/retaining_ring/S0016/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "rheostat",
+    "sample_id": "S0012",
+    "group_folder": "rheostat/S0012",
+    "views": [
+      "data/train_raw/Train/rheostat/S0012/0.png",
+      "data/train_raw/Train/rheostat/S0012/1.png",
+      "data/train_raw/Train/rheostat/S0012/2.png",
+      "data/train_raw/Train/rheostat/S0012/3.png",
+      "data/train_raw/Train/rheostat/S0012/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "rheostat",
+    "sample_id": "S0015",
+    "group_folder": "rheostat/S0015",
+    "views": [
+      "data/train_raw/Train/rheostat/S0015/0.png",
+      "data/train_raw/Train/rheostat/S0015/1.png",
+      "data/train_raw/Train/rheostat/S0015/2.png",
+      "data/train_raw/Train/rheostat/S0015/3.png",
+      "data/train_raw/Train/rheostat/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "self_lock_switch",
+    "sample_id": "S0001",
+    "group_folder": "self_lock_switch/S0001",
+    "views": [
+      "data/train_raw/Train/self_lock_switch/S0001/0.png",
+      "data/train_raw/Train/self_lock_switch/S0001/1.png",
+      "data/train_raw/Train/self_lock_switch/S0001/2.png",
+      "data/train_raw/Train/self_lock_switch/S0001/3.png",
+      "data/train_raw/Train/self_lock_switch/S0001/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "self_lock_switch",
+    "sample_id": "S0019",
+    "group_folder": "self_lock_switch/S0019",
+    "views": [
+      "data/train_raw/Train/self_lock_switch/S0019/0.png",
+      "data/train_raw/Train/self_lock_switch/S0019/1.png",
+      "data/train_raw/Train/self_lock_switch/S0019/2.png",
+      "data/train_raw/Train/self_lock_switch/S0019/3.png",
+      "data/train_raw/Train/self_lock_switch/S0019/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "silicon_cell_sensor",
+    "sample_id": "S0017",
+    "group_folder": "silicon_cell_sensor/S0017",
+    "views": [
+      "data/train_raw/Train/silicon_cell_sensor/S0017/0.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0017/1.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0017/2.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0017/3.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0017/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "silicon_cell_sensor",
+    "sample_id": "S0004",
+    "group_folder": "silicon_cell_sensor/S0004",
+    "views": [
+      "data/train_raw/Train/silicon_cell_sensor/S0004/0.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0004/1.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0004/2.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0004/3.png",
+      "data/train_raw/Train/silicon_cell_sensor/S0004/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "single_switch",
+    "sample_id": "S0002",
+    "group_folder": "single_switch/S0002",
+    "views": [
+      "data/train_raw/Train/single_switch/S0002/0.png",
+      "data/train_raw/Train/single_switch/S0002/1.png",
+      "data/train_raw/Train/single_switch/S0002/2.png",
+      "data/train_raw/Train/single_switch/S0002/3.png",
+      "data/train_raw/Train/single_switch/S0002/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "single_switch",
+    "sample_id": "S0015",
+    "group_folder": "single_switch/S0015",
+    "views": [
+      "data/train_raw/Train/single_switch/S0015/0.png",
+      "data/train_raw/Train/single_switch/S0015/1.png",
+      "data/train_raw/Train/single_switch/S0015/2.png",
+      "data/train_raw/Train/single_switch/S0015/3.png",
+      "data/train_raw/Train/single_switch/S0015/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "smd_receiver_module",
+    "sample_id": "S0001",
+    "group_folder": "smd_receiver_module/S0001",
+    "views": [
+      "data/train_raw/Train/smd_receiver_module/S0001/0.png",
+      "data/train_raw/Train/smd_receiver_module/S0001/1.png",
+      "data/train_raw/Train/smd_receiver_module/S0001/2.png",
+      "data/train_raw/Train/smd_receiver_module/S0001/3.png",
+      "data/train_raw/Train/smd_receiver_module/S0001/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "smd_receiver_module",
+    "sample_id": "S0006",
+    "group_folder": "smd_receiver_module/S0006",
+    "views": [
+      "data/train_raw/Train/smd_receiver_module/S0006/0.png",
+      "data/train_raw/Train/smd_receiver_module/S0006/1.png",
+      "data/train_raw/Train/smd_receiver_module/S0006/2.png",
+      "data/train_raw/Train/smd_receiver_module/S0006/3.png",
+      "data/train_raw/Train/smd_receiver_module/S0006/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "suction_cup",
+    "sample_id": "S0018",
+    "group_folder": "suction_cup/S0018",
+    "views": [
+      "data/train_raw/Train/suction_cup/S0018/0.png",
+      "data/train_raw/Train/suction_cup/S0018/1.png",
+      "data/train_raw/Train/suction_cup/S0018/2.png",
+      "data/train_raw/Train/suction_cup/S0018/3.png",
+      "data/train_raw/Train/suction_cup/S0018/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "suction_cup",
+    "sample_id": "S0005",
+    "group_folder": "suction_cup/S0005",
+    "views": [
+      "data/train_raw/Train/suction_cup/S0005/0.png",
+      "data/train_raw/Train/suction_cup/S0005/1.png",
+      "data/train_raw/Train/suction_cup/S0005/2.png",
+      "data/train_raw/Train/suction_cup/S0005/3.png",
+      "data/train_raw/Train/suction_cup/S0005/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "toy_tire",
+    "sample_id": "S0019",
+    "group_folder": "toy_tire/S0019",
+    "views": [
+      "data/train_raw/Train/toy_tire/S0019/0.png",
+      "data/train_raw/Train/toy_tire/S0019/1.png",
+      "data/train_raw/Train/toy_tire/S0019/2.png",
+      "data/train_raw/Train/toy_tire/S0019/3.png",
+      "data/train_raw/Train/toy_tire/S0019/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "toy_tire",
+    "sample_id": "S0012",
+    "group_folder": "toy_tire/S0012",
+    "views": [
+      "data/train_raw/Train/toy_tire/S0012/0.png",
+      "data/train_raw/Train/toy_tire/S0012/1.png",
+      "data/train_raw/Train/toy_tire/S0012/2.png",
+      "data/train_raw/Train/toy_tire/S0012/3.png",
+      "data/train_raw/Train/toy_tire/S0012/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "travel_switch",
+    "sample_id": "S0002",
+    "group_folder": "travel_switch/S0002",
+    "views": [
+      "data/train_raw/Train/travel_switch/S0002/0.png",
+      "data/train_raw/Train/travel_switch/S0002/1.png",
+      "data/train_raw/Train/travel_switch/S0002/2.png",
+      "data/train_raw/Train/travel_switch/S0002/3.png",
+      "data/train_raw/Train/travel_switch/S0002/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "travel_switch",
+    "sample_id": "S0014",
+    "group_folder": "travel_switch/S0014",
+    "views": [
+      "data/train_raw/Train/travel_switch/S0014/0.png",
+      "data/train_raw/Train/travel_switch/S0014/1.png",
+      "data/train_raw/Train/travel_switch/S0014/2.png",
+      "data/train_raw/Train/travel_switch/S0014/3.png",
+      "data/train_raw/Train/travel_switch/S0014/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vacuum_switch",
+    "sample_id": "S0010",
+    "group_folder": "vacuum_switch/S0010",
+    "views": [
+      "data/train_raw/Train/vacuum_switch/S0010/0.png",
+      "data/train_raw/Train/vacuum_switch/S0010/1.png",
+      "data/train_raw/Train/vacuum_switch/S0010/2.png",
+      "data/train_raw/Train/vacuum_switch/S0010/3.png",
+      "data/train_raw/Train/vacuum_switch/S0010/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vacuum_switch",
+    "sample_id": "S0003",
+    "group_folder": "vacuum_switch/S0003",
+    "views": [
+      "data/train_raw/Train/vacuum_switch/S0003/0.png",
+      "data/train_raw/Train/vacuum_switch/S0003/1.png",
+      "data/train_raw/Train/vacuum_switch/S0003/2.png",
+      "data/train_raw/Train/vacuum_switch/S0003/3.png",
+      "data/train_raw/Train/vacuum_switch/S0003/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vehicle_harness_conductor",
+    "sample_id": "S0007",
+    "group_folder": "vehicle_harness_conductor/S0007",
+    "views": [
+      "data/train_raw/Train/vehicle_harness_conductor/S0007/0.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0007/1.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0007/2.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0007/3.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0007/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vehicle_harness_conductor",
+    "sample_id": "S0002",
+    "group_folder": "vehicle_harness_conductor/S0002",
+    "views": [
+      "data/train_raw/Train/vehicle_harness_conductor/S0002/0.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0002/1.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0002/2.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0002/3.png",
+      "data/train_raw/Train/vehicle_harness_conductor/S0002/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vibration_motor",
+    "sample_id": "S0009",
+    "group_folder": "vibration_motor/S0009",
+    "views": [
+      "data/train_raw/Train/vibration_motor/S0009/0.png",
+      "data/train_raw/Train/vibration_motor/S0009/1.png",
+      "data/train_raw/Train/vibration_motor/S0009/2.png",
+      "data/train_raw/Train/vibration_motor/S0009/3.png",
+      "data/train_raw/Train/vibration_motor/S0009/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "vibration_motor",
+    "sample_id": "S0019",
+    "group_folder": "vibration_motor/S0019",
+    "views": [
+      "data/train_raw/Train/vibration_motor/S0019/0.png",
+      "data/train_raw/Train/vibration_motor/S0019/1.png",
+      "data/train_raw/Train/vibration_motor/S0019/2.png",
+      "data/train_raw/Train/vibration_motor/S0019/3.png",
+      "data/train_raw/Train/vibration_motor/S0019/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "wireless_receiver_module",
+    "sample_id": "S0014",
+    "group_folder": "wireless_receiver_module/S0014",
+    "views": [
+      "data/train_raw/Train/wireless_receiver_module/S0014/0.png",
+      "data/train_raw/Train/wireless_receiver_module/S0014/1.png",
+      "data/train_raw/Train/wireless_receiver_module/S0014/2.png",
+      "data/train_raw/Train/wireless_receiver_module/S0014/3.png",
+      "data/train_raw/Train/wireless_receiver_module/S0014/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  },
+  {
+    "category": "wireless_receiver_module",
+    "sample_id": "S0011",
+    "group_folder": "wireless_receiver_module/S0011",
+    "views": [
+      "data/train_raw/Train/wireless_receiver_module/S0011/0.png",
+      "data/train_raw/Train/wireless_receiver_module/S0011/1.png",
+      "data/train_raw/Train/wireless_receiver_module/S0011/2.png",
+      "data/train_raw/Train/wireless_receiver_module/S0011/3.png",
+      "data/train_raw/Train/wireless_receiver_module/S0011/4.png"
+    ],
+    "label": 0,
+    "label_source": "competition_train_normal_only_rule"
+  }
+]

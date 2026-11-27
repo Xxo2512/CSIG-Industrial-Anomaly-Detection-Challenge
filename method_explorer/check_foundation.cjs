@@ -1,0 +1,7 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');let h=fs.readFileSync('dist/foundation.html','utf8'),script=h.match(/<script>([\s\S]*?)<\/script>/)[1];new Function(script);
+const elements=new Map();const el=id=>{if(!elements.has(id))elements.set(id,{value:id==='attentionRange'?'10':'',innerHTML:'',textContent:'',addEventListener(){}});return elements.get(id)};const context=vm.createContext({window:{},document:{getElementById:el},console});vm.runInContext(fs.readFileSync('dist/data-composition.js','utf8'),context);vm.runInContext(script,context);
+assert.equal(context.window.B06_DATA.length,100);assert.equal(context.window.B06_DATA.filter(x=>x.train).length,50);assert.equal(context.window.B06_DATA.reduce((s,x)=>s+x.test,0),2250);
+assert.equal((el('categoryRows').innerHTML.match(/<tr>/g)||[]).length,100);el('categorySearch').value='3_adapter';vm.runInContext('categories()',context);assert.equal((el('categoryRows').innerHTML.match(/<tr>/g)||[]).length,1);
+for(const val of ['-30','0','40']){el('attentionRange').value=val;vm.runInContext('attention()',context);assert(!el('attentionBars').innerHTML.includes('NaN'));assert(!el('attentionResult').textContent.includes('NaN'));}
+const ids=[...h.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length);for(const match of h.matchAll(/href="#([^"]+)"/g))assert(ids.includes(match[1]));
+console.log('PASS: 100-category totals/search, attention simulation endpoints, script syntax, unique IDs and section links.');

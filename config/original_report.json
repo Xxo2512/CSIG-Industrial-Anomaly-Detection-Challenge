@@ -1,0 +1,17 @@
+{
+  "state": "complete",
+  "selected": {
+    "id": "top0.001_w100",
+    "weight": 1.0,
+    "fraction": 0.001
+  },
+  "samples": 2250,
+  "unseen_scores_updated": 1000,
+  "seen_scores_preserved": 1250,
+  "mask_files_copied": 11250,
+  "all_mask_contents_identical_by_construction": true,
+  "archive_bytes": 297787716,
+  "seconds": 58.912007570266724,
+  "official_submission_performed": false,
+  "independent_full_output_reaudit_performed": false
+}
